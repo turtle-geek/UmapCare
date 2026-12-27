@@ -180,6 +180,6 @@ pip install pandas numpy scikit-learn umap-learn matplotlib seaborn scipy plotly
 - The UMAP model is trained on 7,383 diabetes patients
 - Random state is set to 42 for reproducibility
 - The visualization uses refined shading parameters for optimal cluster visibility
-- Facility placement optimization identifies 48 optimal sites to increase coverage from 65.4% to 79.7%
+- Facility placement optimization identifies 35 optimal sites to increase coverage from 64.3% to 90.2% (10 km radius)
 - Geographic distance analysis covers Stormont Vail Health cities across Kansas
 - Two-stage regression model quantifies "travel friction" impact on healthcare utilization
